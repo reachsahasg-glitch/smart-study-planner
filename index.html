@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>smart-study-planner made by sahana</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="title">SMART STUDY PLANNER</h1>
+    
+    <table id="plannerTable">
+      <thead>
+        <tr>
+          <th>SUBJECTS</th>
+          <th>STUDY TASKS</th>
+          <th>PRIORITY</th>
+          <th>MATERIALS</th>
+        </tr>
+      </thead>
+      <tbody id="taskTableBody"></tbody>
+    </table>
+      
+      <div class="task-input">
+        <select id="taskSubject">
+<option value="" disabled selected>Select Subject</option>
+<option value="Physics">Physics</option>
+<option value="Chemistry">Chemistry</option>
+<option value="Mathematics">Mathematics</option>
+<option value="Economics">Economics</option>
+<option value="General Paper">General Paper</option>
+        </select>
+        <input type="text" id="taskInput" placeholder="Add Study Task">
+        <button onclick="addCustomTask()">Add</button>
+      </div>
+  
+      
+       
+    
+    <div id="messageBox"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
